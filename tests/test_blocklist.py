@@ -39,13 +39,13 @@ def test_the_nearest_cluster_cannot_be_closed():
 
 
 def test_closing_too_many_is_refused():
-    """Открытыми обязано остаться хотя бы пять."""
-    много = {u.code for u in ВСЕ[:7]}
+    """Открытыми обязано остаться хотя бы три."""
+    много = {u.code for u in ВСЕ[:8]}
     assert "останется" in blocklist.check(много, ВСЕ, nearest=None)
 
 
 def test_exactly_keep_open_left_is_allowed():
-    """Граница включительно: пять открытых -- ещё можно."""
+    """Граница включительно: три открытых -- ещё можно."""
     сколько = len(ВСЕ) - blocklist.KEEP_OPEN
     assert blocklist.check({u.code for u in ВСЕ[:сколько]}, ВСЕ) == ""
 

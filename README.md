@@ -94,7 +94,7 @@ get if you close everything. Three guards, and they cannot be overridden:
 
 - **the nearest cluster can never be closed** — without it there is nowhere to
   look for a match;
-- **at least five clusters must stay open**;
+- **at least three clusters must stay open**;
 - **the check runs before the first command** — a refusal halfway through would
   leave half the rules in place.
 
@@ -235,7 +235,7 @@ Steam Datagram Relay» — именно это получится, если за
 
 - **ближайший кластер закрыть нельзя никогда** — без него искать матч будет
   негде;
-- **открытыми обязано остаться не меньше пяти**;
+- **открытыми обязано остаться не меньше трёх**;
 - **проверка идёт до первой команды** — отказ на середине оставил бы половину
   правил поставленными.
 

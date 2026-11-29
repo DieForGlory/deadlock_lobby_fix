@@ -11,7 +11,7 @@ log = logging.getLogger(__name__)
 
 MARK = "DeadlockLobbyFix-relay"
 
-KEEP_OPEN = 5
+KEEP_OPEN = 3
 
 GIVE_UP_S = 60
 

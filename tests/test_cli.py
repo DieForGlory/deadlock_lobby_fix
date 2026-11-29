@@ -86,7 +86,7 @@ def test_blocking_the_nearest_is_refused(мир, capsys):
 
 
 def test_blocking_too_many_is_refused(мир, capsys):
-    много = ["fra", "sto", "waw", "lhr", "par", "iad", "dfw"]
+    много = ["fra", "sto", "waw", "lhr", "par", "iad", "dfw", "syd"]
     assert cli.main(["block", *много, "--yes"]) == 2
     assert мир["правила"] == []
     assert "останется" in capsys.readouterr().err.lower()
